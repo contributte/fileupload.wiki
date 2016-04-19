@@ -1,5 +1,6 @@
-Seznam plánovaných vylepšení do dalších verzí:
+Seznam plánovaných vylepšení do dalších verzí. Seznam je řazen dle priorit, 1 je nejvyšší.
 
-* HTML5 rozhraní nezávislé na Bootstrapu
-* Minimalizované druhy rozhraní
-* Možnost přejmenování souboru
+# Ikonky dle typu souborů
+# Možnost přejmenování souboru
+# Minimalizované druhy rozhraní
+# HTML5 rozhraní nezávislé na Bootstrapu
