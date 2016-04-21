@@ -1,7 +1,7 @@
-Komponenta nabízí vlastní možnost zpracování uploadu souboru. K tomuto účelu zde slouží tzv. UploadModel. Komponenta v základu využívá vlastní UploadModel, který ovšem soubory fyzicky neukládá na server.
+Komponenta nabízí vlastní možnost zpracování uploadu souboru. K tomuto účelu zde slouží tzv. UploadModel. V základu se využívá vlastní UploadModel, který ovšem soubory fyzicky neukládá na server.
 
 ## Interface
-Vlastní UploadModel musí implementovat rozhraní \Zet\FileUpload\Model\IUploadModel.
+Vlastní UploadModel musí implementovat rozhraní **\Zet\FileUpload\Model\IUploadModel**.
 ```php
 namespace Zet\FileUpload\Model;
 
