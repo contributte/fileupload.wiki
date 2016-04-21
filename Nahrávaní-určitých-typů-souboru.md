@@ -1,5 +1,5 @@
 ## Filtrování souborů
-Nahrávané soubory lze filtrovat pomocí jejich mimetype, případně koncovky, je možné tak omezit nahrávání pouze na obrázky. K tomuto účelu existují filtrační třídy.
+Nahrané soubory lze filtrovat pomocí jejich mimetype, případně koncovky, je třeba možné tak omezit nahrávání souborů pouze na obrázky. K tomuto účelu existují filtrační třídy.
 
 Všechny filtry jsou instancí abstraktní třídy **\Zet\FileUpload\Filter\BaseFilter**, který implementuje základní metodiku určování správnosti souboru pomocí mimetype, případně dle koncovky souboru. Tento základní filtr implementuje rozhraní **\Zet\FileUpload\Filter\IMimeTypeFilter**.
 
