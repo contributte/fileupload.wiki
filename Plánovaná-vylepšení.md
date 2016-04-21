@@ -1,8 +1,3 @@
-## Verze 1.1.0
-* Pokud soubor není obrázek, bude místo náhledu zobrazen typ souboru.
-* Omezení typů souborů, které lze nahrávat.
-* Přejmenování souboru.
-
 ## Verze 1.2.0
 * Minimalizované druhy rozhraní.
 
