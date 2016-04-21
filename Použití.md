@@ -19,4 +19,5 @@ Nahrané soubory lze pak snadno získat při zpracování formuláře z pole **$
 FileUploadControl::setMaxFiles(25); // Nastaví maximální počet souborů.
 FileUploadControl::setMaxFileSize("2M"); // Nastaví maximální velikost souboru. V tomto případě 2MB.
 FileUploadControl::setUploadModel('\Model\File\UploadModel'); // Nastaví vlastní upload model.
+FileUploadControl::setFileFilter('Zet\FileUpload\Filter\ImageFilter');
 ```
