@@ -1,4 +1,4 @@
-Zaregistrovanou komponentu lze pak snadno použít zavolám metody *addFileUpload()*.
+Zaregistrovanou komponentu lze použít zavoláním metody *addFileUpload()*.
 ```php
 protected function createComponentMyForm() {
 	$form = new \Nette\Application\UI\Form;
@@ -7,12 +7,12 @@ protected function createComponentMyForm() {
 	return $form;
 }
 ```
-Metoda *addFileUpload()* má jeden povinný parametr a to název. Dále ovšem nabízí další dva nepovinné parametry - *maximální počet souborů* a *maximální velikosti souboru*.
+Metoda *addFileUpload()* má jeden povinný parametr a to název. Dále ovšem lze využít další dva nepovinné parametry - *maximální počet souborů* a *maximální velikosti souboru*.
 
-Maximální velikosti souboru lze předat ve formátu **3M** nebo **500K**. Pokud maximální velikost není nastavena, bude načtena maximální velikost souboru pro upload z php.ini.
+Maximální velikosti souboru lze předat ve formátu **3M** nebo **500K**. Pokud maximální velikost není nastavena, bude načtena maximální velikost souboru pro upload z **php.ini**.
 
 ## Zpracování
-Nahrané soubory lze pak snadno získat při zpracování formuláře z pole **$values**. Prvek vrací pole přesně takových hodnot, které vrací metoda **save()** UploadModelu.
+Nahrané soubory lze získat při zpracování formuláře z pole **$values**. Prvek vrací pole přesně takových hodnot, které vrací metoda **save()** UploadModelu.
 
 ## Settery
 ```php
