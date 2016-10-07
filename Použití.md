@@ -11,6 +11,14 @@ Metoda *addFileUpload()* má jeden povinný parametr a to název. Dále ovšem l
 
 Maximální velikosti souboru lze předat ve formátu **3M** nebo **500K**. Pokud maximální velikost není nastavena, bude načtena maximální velikost souboru pro upload z **php.ini**.
 
+## UI Mode
+Od verze 1.2.0 lze měnit vzhled uploaderu pomocí funkce FileUploadControl::setUIMode(), funkce příjímá jako parametr konstanty UI_FULL a UI_MINIMAL.
+
+```php
+FileUploadControl::setUIMode(FileUploadControl::UI_FULL); // Plné rozhraní.
+FileUploadControl::setUIMode(FileUploadControl::UI_MINIMAL); // Minimalizované rozhraní.
+```
+
 ## Zpracování
 Nahrané soubory lze získat při zpracování formuláře z pole **$values**. Prvek vrací pole přesně takových hodnot, které vrací metoda **save()** UploadModelu.
 
