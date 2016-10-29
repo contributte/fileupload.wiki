@@ -22,6 +22,6 @@ Jelikož komponenta využívá externí soubory a styly pro fileupload, je potř
 ### Načtení skriptů a stylů
 Na libovolném místě, dle potřeby, stačí zavolat následující dvě funkce pro načtení CSS stylů a skriptů.
 ```
-{\Zet\FileUpload\FileUploadControl::getStyleSheet($basePath)}
+{\Zet\FileUpload\FileUploadControl::getHead($basePath)}
 {\Zet\FileUpload\FileUploadControl::getScripts($basePath)}
 ``` 
