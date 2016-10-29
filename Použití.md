@@ -28,4 +28,5 @@ FileUploadControl::setMaxFiles(25); // Nastaví maximální počet souborů.
 FileUploadControl::setMaxFileSize("2M"); // Nastaví maximální velikost souboru. V tomto případě 2MB.
 FileUploadControl::setUploadModel('\Model\File\UploadModel'); // Nastaví vlastní upload model.
 FileUploadControl::setFileFilter('\Zet\FileUpload\Filter\ImageFilter'); // Nastaví omezení nahrávaní souborů na určené typy. Lze zapsat stringem vlastní třídu nebo použít konstanty FileUploadControl.
+FileUploadControl::setUiTemplate(FileUploadControl::UI_FULL, __DIR__ . "/path/to/my/template.latte");
 ```
