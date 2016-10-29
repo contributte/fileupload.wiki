@@ -47,6 +47,6 @@ Metoda rename slouží k přejmenování nahraného souboru. Jejím prvním para
 ## Nastavení modelu
 Vlastní modelovou třídu lze zapsat do fileupload extension v config.neon.
 ```
-fileupload:
+fileUpload:
     uploadModel: App\Model\MyUploadModel
 ```
