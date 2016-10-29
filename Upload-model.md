@@ -45,7 +45,8 @@ Metoda remove je k odstranění souboru po nahrání, jejím parametrem je hodno
 Metoda rename slouží k přejmenování nahraného souboru. Jejím prvním parametrem je hodnota, která byla vrácena funkcí save a nový název souboru. Rename by měl vracet stejnou hodnotu jako save.
 
 ## Nastavení modelu
-Vlastní modelovou třídu pro upload lze zadat funkci register v bootstrap.php. Jelikož komponenta pracuje s DI containerem, lze předat libovolnou zaregistrovanou službu.
-```php
-Zet\FileUpload\FileUploadControl::register($container, '\Model\File\UploadModel');
+Vlastní modelovou třídu lze zapsat do fileupload extension v config.neon.
+```
+fileupload:
+    uploadModel: App\Model\MyUploadModel
 ```
