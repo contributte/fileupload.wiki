@@ -1,7 +1,19 @@
 ## Registrace
-Do vašeho bootstrap souboru stačí přidat následující řádku:
-```php
-Zet\FileUpload\FileUploadControl::register($container);
+Do souboru config.neon stačí zaregistrovat nové rozšíření:
+```
+extensions:
+    fileUpload: Zet\FileUpload\FileUploadExtension
+```
+### Konfigurace
+FileUploader lze globálně ovlivnit pomocí nastavení v config.neon, lze využít následující:
+```
+fileUpload:
+	maxFiles: 10
+	maxFileSize: 2M
+	fileFilter: Zet\FileUpload\Filter\ImageFilter
+	uploadModel: App\Model\MyUploadModel
+	uiMode: # full nebo minimal
+
 ```
 
 ## Skripty a styly
