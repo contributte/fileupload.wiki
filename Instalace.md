@@ -13,7 +13,6 @@ fileUpload:
 	fileFilter: Zet\FileUpload\Filter\ImageFilter
 	uploadModel: App\Model\MyUploadModel
 	uiMode: # full nebo minimal
-
 ```
 
 ## Skripty a styly
