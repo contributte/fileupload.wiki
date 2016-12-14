@@ -5,4 +5,3 @@
 3. [[Nahrávaní dle typu souboru]]
 4. [[Použití]]
 5. [[Odchytávání chyb]]
-6. [[Plánovaná vylepšení]]
