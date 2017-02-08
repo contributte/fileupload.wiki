@@ -1,2 +1,2 @@
-## Verze 1.3.0
-* Přidání HTML5 rozhraní (nezávislé na bootstrapu).
+## Verze 2.0.0-beta1
+* Viz. [milestone](https://github.com/JZechy/jQuery-FileUpload/milestone/3)
