@@ -15,9 +15,10 @@ interface IUploadModel {
 	/**
 	 * Uložení nahraného souboru.
 	 * @param \Nette\Http\FileUpload $file
+	 * @param array $params Pole vlastních hodnot.
 	 * @return mixed Vlastní navrátová hodnota.
 	 */
-	public function save(\Nette\Http\FileUpload $file);
+	public function save(\Nette\Http\FileUpload $file, array $params = []);
 
 	/**
 	 * Zpracování přejmenování souboru.
@@ -38,7 +39,7 @@ interface IUploadModel {
 
 Interface poskytuje tři hlavní metody - save, rename a remove. 
 
-Save se volá při nahrávání souboru na server, od této metody se očekává libovolná návratová hodnota, která bude poté navrácena při získávání hodnoty pole při zpracování formuláře.
+Save se volá při nahrávání souboru na server, od této metody se očekává libovolná návratová hodnota, která bude poté navrácena při získávání hodnoty pole při zpracování formuláře. Pokud byly metodou **FileUploadControl::setParams()** nastaveny vlastní parametry pro odesílané soubory, předávají se jako pole do parametr **$params**.
 
 Metoda remove je k odstranění souboru po nahrání, jejím parametrem je hodnota, která byla navrácena funkcí save.
 
