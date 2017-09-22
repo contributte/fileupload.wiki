@@ -8,7 +8,7 @@
 
 # Verze 2.0.0
 
-* [[Rendering]]
+1. [[Rendering]]
 
 # Ostatní
 
