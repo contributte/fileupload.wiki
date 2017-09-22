@@ -8,7 +8,8 @@
 
 # Verze 2.0.0
 
-1. [[Rendering]]
+1. [[Přechod z 1.2 na 2.0]]
+2. [[Rendering]]
 
 # Ostatní
 
