@@ -1,3 +1,3 @@
-**_TO DO_**
-
 ## Registrace
+
+* Z registrace odebrána položka uiMode. Nově nahrazeno nastavením Renderer.
