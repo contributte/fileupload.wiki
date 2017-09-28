@@ -1,8 +1,8 @@
 ## Výchozí renderery
 Fileuploader přichází s třemi předdefinovanými renderery:
-* Html5Renderer
-* Bootstrap3Renderer
-* Bootstrap4Renderer
+* [Html5Renderer](https://github.com/JZechy/jQuery-FileUpload/blob/master/src/Template/Renderer/Html5Renderer.php)
+* [Bootstrap3Renderer](https://github.com/JZechy/jQuery-FileUpload/blob/master/src/Template/Renderer/Bootstrap3Renderer.php)
+* [Bootstrap4Renderer](https://github.com/JZechy/jQuery-FileUpload/blob/master/src/Template/Renderer/Bootstrap4Renderer.php)
 
 Ve výchozím nastavení se vybírá Html5Renderer.
 
