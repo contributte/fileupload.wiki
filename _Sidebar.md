@@ -10,6 +10,7 @@
 
 1. [[Přechod z 1.2 na 2.0]]
 2. [[Rendering]]
+3. [[Výchozí soubory]]
 
 # Ostatní
 
