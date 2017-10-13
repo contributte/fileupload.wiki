@@ -11,3 +11,4 @@ jQuery-FileUpload je komponenta, fungující jako rozšíření UploadControl v 
 
 * [[Přechod z 1.2 na 2.0]]
 * [[Rendering]]
+* [[Výchozí soubory]]
