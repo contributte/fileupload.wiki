@@ -7,6 +7,9 @@
 
 Do konfigurace byly přidány nové možnosti:
 
+### renderer
+Nahrazující uiMode, přejímá název třídy, která bude zajišťovat vykreslení FileUploaderu. Lze použít předdefinované nebo napsat vlastní.
+
 ### translator
 Název třídy, která má sloužit jako translator. Nepovinný parametr, pokud není zadán, uploader se pokusí vyhledat službu rozhraní **\Nette\Localization\ITranslator**.
 
